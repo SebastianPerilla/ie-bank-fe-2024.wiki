@@ -32,6 +32,8 @@ The IE Bank Account Management System is designed to allow users to manage their
 
 ### Infrastructure Architecture  
 The infrastructure is built to support multiple environments, each serving a distinct role in the software development lifecycle: local, development, and UAT (User Acceptance Testing). The project is currently focused on developing for the UAT environment, where end-user feedback will be gathered to refine features, address bugs, and prepare for production deployment.
+![image](https://github.com/user-attachments/assets/9cae89d2-d11e-498c-aa7a-56131ea6eaa2)
+
 
 ## Release Strategy
 
@@ -78,6 +80,17 @@ For cost-efficiency, Azure’s Business Critical database tier and PostgreSQL da
 - **Estimated Monthly Cost:** €140
 
 ## System Maintenance and Support
+
+#### Entity Relationship Diagram
+![image](https://github.com/user-attachments/assets/a5984026-019b-4d1a-9871-9541a1cc6702)
+
+#### Data Dictionary
+![image](https://github.com/user-attachments/assets/6c4264df-db20-4feb-8652-0e7338f904d6)
+
+#### Data Flow Diagram
+
+
+
 
 System maintenance will involve regularly scheduled software updates and security patches to prevent disruptions. A dedicated monitoring system will track key performance metrics, error logs, and other indicators of system health. Users will have access to support through a help desk, with documentation maintained for both developers and users.
 
