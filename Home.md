@@ -81,6 +81,9 @@ For cost-efficiency, Azure’s Business Critical database tier and PostgreSQL da
 
 ## System Maintenance and Support
 
+### Sequential Model
+![image](https://github.com/user-attachments/assets/b40eb121-776e-4f07-9b08-da19b6f43650)
+
 #### Entity Relationship Diagram
 ![image](https://github.com/user-attachments/assets/a5984026-019b-4d1a-9871-9541a1cc6702)
 
@@ -88,6 +91,9 @@ For cost-efficiency, Azure’s Business Critical database tier and PostgreSQL da
 ![image](https://github.com/user-attachments/assets/6c4264df-db20-4feb-8652-0e7338f904d6)
 
 #### Data Flow Diagram
+![image](https://github.com/user-attachments/assets/cf6f1572-a5b8-47f1-8d1c-eefbb5dcecc1)
+
+
 
 
 
